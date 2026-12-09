@@ -165,7 +165,7 @@ body {
 }
 .btn {
     background-color: #354024;
-    color: white;
+    color: #E5D7C4;
     text-decoration: none;
     padding: 12px 24px;
     border-radius: 8px;
@@ -590,6 +590,12 @@ body.resume-page {
 .resume-card li {
     margin-bottom: 8px;
 }
+iframe {
+    width: 50%;
+    height: 800px;
+    display: block;
+    margin: 0 auto;
+}
 
 /* SKILLS & TOOLS */
 
@@ -653,7 +659,7 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 30px;
+    gap: 25px;
 
     list-style: none;
 
@@ -677,7 +683,7 @@ nav {
     display: block;
 }
 body.contact-page {
-    background-color: #354024;
+    background-color: #777D58;
     min-height: 100vh;
 }
 
@@ -688,7 +694,7 @@ body.contact-page {
 }
 
 #contact-title {
-    color: #E5D7C4;
+    color: #4C3D19;
     text-align: center;
     font-size: 72px;
     margin-top: 0;
@@ -746,7 +752,7 @@ body.contact-page {
 
 .contact-form button {
     background-color: #B39A71;
-    color: #354024;
+    color: #4C3D19;
 
     border: none;
     border-radius: 20px;
